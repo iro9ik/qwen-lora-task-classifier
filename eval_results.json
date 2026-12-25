@@ -1,0 +1,354 @@
+{
+  "base": {
+    "label": "MODELE DE BASE",
+    "total": 7,
+    "json_valide": 100.0,
+    "categorie": 57.1,
+    "priorite": 28.6,
+    "bloquant": 85.7,
+    "exact_match": 14.3
+  },
+  "finetuned_lora": {
+    "label": "MODELE FINE-TUNE (LoRA)",
+    "total": 7,
+    "json_valide": 100.0,
+    "categorie": 100.0,
+    "priorite": 100.0,
+    "bloquant": 85.7,
+    "exact_match": 85.7
+  },
+  "merged": {
+    "label": "MODELE FUSIONNE",
+    "total": 7,
+    "json_valide": 100.0,
+    "categorie": 100.0,
+    "priorite": 100.0,
+    "bloquant": 85.7,
+    "exact_match": 85.7
+  },
+  "base_details": [
+    {
+      "task": "Ajouter la pagination sur la liste des commandes",
+      "expected": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false,
+        "description": "Ajouter la pagination sur la liste des commandes"
+      },
+      "raw": "```json\n{\n  \"categorie\": \"administratif\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false,\n  \"description\": \"Ajouter la pagination sur la liste des commandes\"\n}\n```",
+      "exact_match": false
+    },
+    {
+      "task": "L'application plante au démarrage sur Android 14",
+      "expected": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "predicted": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "```json\n{\n  \"categorie\": \"administratif\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false\n}\n```",
+      "exact_match": false
+    },
+    {
+      "task": "Rédiger le compte rendu de la réunion d'hier",
+      "expected": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "redaction",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "```json\n{\n  \"categorie\": \"redaction\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false\n}\n```",
+      "exact_match": false
+    },
+    {
+      "task": "Comparer les ventes par région sur les douze derniers mois",
+      "expected": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "analyse_donnees",
+        "priorite": "haute",
+        "bloquant": false,
+        "description": "Comparer les ventes par région sur les douze derniers mois"
+      },
+      "raw": "```json\n{\n  \"categorie\": \"analyse_donnees\",\n  \"priorite\": \"haute\",\n  \"bloquant\": false,\n  \"description\": \"Comparer les ventes par région sur les douze derniers mois\"\n}\n```",
+      "exact_match": false
+    },
+    {
+      "task": "Déclarer les notes de frais du déplacement à Lyon",
+      "expected": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false,
+        "description": "Déclaration des notes de frais pour le déplacement à Lyon"
+      },
+      "raw": "```json\n{\n  \"categorie\": \"administratif\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false,\n  \"description\": \"Déclaration des notes de frais pour le déplacement à Lyon\"\n}\n```",
+      "exact_match": true
+    },
+    {
+      "task": "Un client demande un remboursement pour une commande arrivée endommagée",
+      "expected": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "support_client",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "{\n  \"categorie\": \"support_client\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false\n}",
+      "exact_match": false
+    },
+    {
+      "task": "Quel est le meilleur restaurant près de la gare ?",
+      "expected": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "reunion",
+        "priorite": "basse",
+        "bloquant": false,
+        "description": "Recherche d'un restaurant pour une réunion prochaine à proximité de la gare."
+      },
+      "raw": "{\n  \"categorie\": \"reunion\",\n  \"priorite\": \"basse\",\n  \"bloquant\": false,\n  \"description\": \"Recherche d'un restaurant pour une réunion prochaine à proximité de la gare.\"\n}",
+      "exact_match": false
+    }
+  ],
+  "finetuned_details": [
+    {
+      "task": "Ajouter la pagination sur la liste des commandes",
+      "expected": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"developpement\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "L'application plante au démarrage sur Android 14",
+      "expected": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "predicted": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "raw": "{\"categorie\": \"bug\", \"priorite\": \"haute\", \"bloquant\": true}",
+      "exact_match": true
+    },
+    {
+      "task": "Rédiger le compte rendu de la réunion d'hier",
+      "expected": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"redaction\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Comparer les ventes par région sur les douze derniers mois",
+      "expected": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"analyse_donnees\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Déclarer les notes de frais du déplacement à Lyon",
+      "expected": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"administratif\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Un client demande un remboursement pour une commande arrivée endommagée",
+      "expected": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "raw": "{\"categorie\": \"support_client\", \"priorite\": \"haute\", \"bloquant\": true}",
+      "exact_match": false
+    },
+    {
+      "task": "Quel est le meilleur restaurant près de la gare ?",
+      "expected": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"autre\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "exact_match": true
+    }
+  ],
+  "merged_details": [
+    {
+      "task": "Ajouter la pagination sur la liste des commandes",
+      "expected": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"developpement\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "L'application plante au démarrage sur Android 14",
+      "expected": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "predicted": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "raw": "{\"categorie\": \"bug\", \"priorite\": \"haute\", \"bloquant\": true}",
+      "exact_match": true
+    },
+    {
+      "task": "Rédiger le compte rendu de la réunion d'hier",
+      "expected": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"redaction\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Comparer les ventes par région sur les douze derniers mois",
+      "expected": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"analyse_donnees\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Déclarer les notes de frais du déplacement à Lyon",
+      "expected": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"administratif\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "exact_match": true
+    },
+    {
+      "task": "Un client demande un remboursement pour une commande arrivée endommagée",
+      "expected": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "raw": "{\"categorie\": \"support_client\", \"priorite\": \"haute\", \"bloquant\": true}",
+      "exact_match": false
+    },
+    {
+      "task": "Quel est le meilleur restaurant près de la gare ?",
+      "expected": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "predicted": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "raw": "{\"categorie\": \"autre\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "exact_match": true
+    }
+  ]
+}

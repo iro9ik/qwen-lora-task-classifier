@@ -1,0 +1,10 @@
+adaptateur/
+modele_fusionne/
+checkpoints/
+__pycache__/
+.ipynb_checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pyc
+.DS_Store
